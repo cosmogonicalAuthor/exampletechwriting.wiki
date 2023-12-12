@@ -18,3 +18,37 @@ For more detailed info, or maybe steps in a process, or perhaps table headings. 
 
 
 By adding pound signs, you can get up to 6 headings, just like HTML!
+
+
+
+## Adding Tables
+
+Tables are so simple that they're difficult in markdown. We're going to be using some syntax that has to be used to set up the specific columns and rows. It's annoying, but you can always copypaste from this page, and adjust based on your needs:
+
+
+### Basic Column structure
+
+| col1 | col2 | col3 |
+--- | --- | ---
+| col1 text | col2 text | col3 text |
+
+Looks alright so far. The vertical lines specify column numbers, and when something's written between them, it appears in the column. The first set is always the column headings. These are followed by the dashes, which don't have the vertical lines that bookend the whole thing. The little dashed bits represent how many columns of data will be there. Then, you repeat the column heading structure and add in the text you need. 
+
+Now here's an example of how rows work:
+
+### Rows and stuff
+
+| Person | Number |
+--- | ---
+| Jamie | 654-998-8767 |
+| Lila | 224-456-5545 |
+
+See, they work the same as columns, in that you write them out line by line. It kind of visually represents the structure of the thing, but in a kind of unintuitive way. Markdown is weird like that. Maybe HTML could help?
+
+### More advanced example!
+
+| **Information type** | **Description** |
+ --- | ---
+| Concept | Use it to provide conceptual information, answering the question "What is this?" |
+| Task | Use it to provide instructional information, answering the question "How to do this?" |
+| Reference | Use it to provide additional information, such as a table with reference values, or additional information |
