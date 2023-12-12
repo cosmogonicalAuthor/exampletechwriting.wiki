@@ -52,3 +52,14 @@ See, they work the same as columns, in that you write them out line by line. It 
 | Concept | Use it to provide conceptual information, answering the question "What is this?" |
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
+
+
+## Adding a Mail Link!
+
+Here's the basic markdown syntax to add a link to an email address:
+
+[link text](mailto:emailaddress)
+
+so if I wanted to have someone click on something to access my email, I would use:
+
+[click here to email me](mailto:noahwrightnaw@gmail.com)
