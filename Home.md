@@ -66,14 +66,14 @@ so if I wanted to have someone click on something to access my email, I would us
 
 ## Images!
 
-Here's a way to include an image into a wiki page. Keep in mind you will need to upload any images with the code tab first. The vertical lines include hover text
+Here's a way to include an image into a wiki page. Keep in mind you will need to upload any images with the code tab first. The exclamation point tells the system to display the image. The bracketed text is just a way to keep track of what the image is when looking at the written content, and not on the real page. Here's Uncle Funkle from Fesh Pince.
 
-| A cool image of Uncle Funkle |()
+![A cool image of Uncle Funkle](https://github.com/cosmogonicalAuthor/exampletechwriting/blob/main/Screenshot%202023-11-29%20010105.png)
 
 ## Table of Contents Setup
 
 A table of contents works similarly to the table, in that you have to write it out with a particular representational syntax. It's mostly just a way to dileneate topics into a hierarchy, though, so nothing too crazy.
 
 # Table of Contents
-1. [My Topic Title](Topic-Subtitle)
-2. [Title 2](Title-2-subtitle)
+1. [The Top of the Page](#Welcome-to-the-exampletechwriting-wiki!)
+2. [Images](#Images!)
