@@ -2,6 +2,7 @@
 
 This basic page is the start of a long and beautiful technical writing career. I'll be showing the different things markdown can do here, just for future reference. This is a basic paragraph, while the sentence above is an h1, using a "#" sign
 
+
 ## Here is another heading, a heading 2
 
 It's smaller and good for adding subtopics.
@@ -75,5 +76,17 @@ Here's a way to include an image into a wiki page. Keep in mind you will need to
 A table of contents works similarly to the table, in that you have to write it out with a particular representational syntax. It's mostly just a way to dileneate topics into a hierarchy, though, so nothing too crazy.
 
 # Table of Contents
-1. [The Top of the Page](##Adding-Tables)
-2. [Images](##Images!)
+1. [Tables]( #adding-tables)
+2. [Rows]( #rows-and-stuff)
+
+
+## Videos!
+
+The code puts up an image, which links to a video on youtube. This code is kind of weird on the source part. It can technically be any image, but this in particular grabs the thumbnail using some changes to the url. Other than that it's a basic div and a href job. 
+
+
+<div align="left">
+<a href="https://www.youtube.com/watch?v=Rot8K_Nx6Sk">
+     <img src="https://img.youtube.com/vi/Rot8K_Nx6Sk/0.jpg" style="width:100%;">
+</a>
+</div>
