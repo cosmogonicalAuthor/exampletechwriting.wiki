@@ -75,5 +75,5 @@ Here's a way to include an image into a wiki page. Keep in mind you will need to
 A table of contents works similarly to the table, in that you have to write it out with a particular representational syntax. It's mostly just a way to dileneate topics into a hierarchy, though, so nothing too crazy.
 
 # Table of Contents
-1. [The Top of the Page](#Welcome-to-the-exampletechwriting-wiki!)
+1. [The Top of the Page](##Adding-Tables)
 2. [Images](##Images!)
