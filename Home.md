@@ -63,3 +63,17 @@ Here's the basic markdown syntax to add a link to an email address:
 so if I wanted to have someone click on something to access my email, I would use:
 
 [click here to email me](mailto:noahwrightnaw@gmail.com)
+
+## Images!
+
+Here's a way to include an image into a wiki page. Keep in mind you will need to upload any images with the code tab first. The vertical lines include hover text
+
+| A cool image of Uncle Funkle |()
+
+## Table of Contents Setup
+
+A table of contents works similarly to the table, in that you have to write it out with a particular representational syntax. It's mostly just a way to dileneate topics into a hierarchy, though, so nothing too crazy.
+
+# Table of Contents
+1. [My Topic Title](Topic-Subtitle)
+2. [Title 2](Title-2-subtitle)
