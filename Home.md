@@ -76,4 +76,4 @@ A table of contents works similarly to the table, in that you have to write it o
 
 # Table of Contents
 1. [The Top of the Page](#Welcome-to-the-exampletechwriting-wiki!)
-2. [Images](#Images!)
+2. [Images](##Images!)
